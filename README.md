@@ -8,14 +8,11 @@ Upload every file in this folder directly into the root of your GitHub repositor
 - `style.css`
 - `script.js`
 - `resume.pdf`
-
-## Add your profile photo
-Put your own portrait photo in this same folder and name it exactly `photo.jpg`.
-The portfolio will show an `AK` fallback until `photo.jpg` is added. Use a clear, square or portrait image.
+- `photo.jpg`
 
 ## Publish with GitHub Pages
 1. Open the repository on GitHub and choose **Add file → Upload files**.
-2. Upload the files above (and `photo.jpg` if ready) into the repository root.
+2. Upload the files above into the repository root.
 3. Commit the changes.
 4. Open **Settings → Pages**.
 5. Set **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
